@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schema-suggester"
+version = "0.1.0"
+description = "CLI utility that suggests Schema.org JSON-LD for HTML documents"
+readme = "README.md"
+authors = [
+  { name = "Schema Suggester Contributors" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.12"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "lxml>=5.0",
+  "readability-lxml>=0.9",
+  "PyYAML>=6.0",
+  "rapidfuzz>=3.9",
+  "tldextract>=5.1",
+  "python-dateutil>=2.9",
+  "requests>=2.32",
+  "sentence-transformers>=2.5",
+  "numpy>=1.24"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "pytest-cov>=4.1",
+  "ruff>=0.6",
+  "black>=24.10",
+  "mypy>=1.11"
+]
+
+[project.scripts]
+schema-suggester = "schema_suggester.cli.main:main"
+
+[tool.black]
+target-version = ["py312"]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "B", "UP", "N", "ANN"]
+ignore = []
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra"
+
+testpaths = ["schema_suggester/tests"]

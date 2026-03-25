@@ -1,0 +1,74 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Distribution / build
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AI agent files
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Environment / secrets
+.env
+
+# Generated output (client-specific data)
+schema-all.graph.json
+rovisys_site_scores.json
+rovisys_site_scores.csv
+data/
+
+# Logs
+logs/
+*.log
+
+# Spreadsheets & office temp files
+*.xlsx
+~$*.xlsx
+*.docx
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

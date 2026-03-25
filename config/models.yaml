@@ -1,0 +1,13 @@
+models:
+  embeddings:
+    provider: huggingface
+    model_name: Qwen/Qwen3-Embedding-0.6B
+    model_revision: latest
+  llm:
+    enabled: true
+    provider: ollama
+    model_name: gpt-oss:20b
+    endpoint: http://localhost:11434
+  reranker:
+    provider: huggingface
+    model_name: Qwen/Qwen3-Reranker-0.6B
